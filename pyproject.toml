@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "device-config-schema"
+version = "0.1.0"
+description = "Declarative validation for device settings with defaults and collected errors"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["config_schema"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
